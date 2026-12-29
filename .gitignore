@@ -1,0 +1,17 @@
+# Data: downloaded with `python -m src.run --download`
+data/*
+!data/README.md
+
+# Large generated files
+results/*.parquet
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.pkl
+
+# Secrets and system files
+.env
+.DS_Store

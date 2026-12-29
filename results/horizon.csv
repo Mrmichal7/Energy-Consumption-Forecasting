@@ -1,0 +1,9 @@
+horizon,features,history,local,global,global_wins,global_gain_%
+24 h,recent,4 weeks,0.743,0.749,11,-0.785
+24 h,recent,1 year,0.506,0.509,9,-0.491
+24 h,older,4 weeks,0.724,0.655,15,9.597
+24 h,older,1 year,0.581,0.511,16,12.097
+1 week,recent,4 weeks,1.017,1.221,5,-20.051
+1 week,recent,1 year,0.745,0.706,10,5.217
+1 week,older,4 weeks,0.944,0.998,6,-5.714
+1 week,older,1 year,0.871,0.756,18,13.239

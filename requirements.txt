@@ -1,0 +1,11 @@
+# Versions used to produce the published results.
+lightgbm==4.7.0
+matplotlib==3.10.9
+numpy==2.4.6
+pandas==2.3.3
+scikit-learn==1.9.1
+shap==0.54.1
+skforecast==0.26.0
+statsmodels==0.15.0
+jupyter
+pytest

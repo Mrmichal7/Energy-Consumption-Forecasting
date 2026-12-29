@@ -1,0 +1,81 @@
+model,building,MAE,RMSE,MASE
+Naive,Rat_education_Keith,18.0713,26.5645,1.0417
+Naive,Rat_education_Nellie,55.4703,94.8933,1.084
+Naive,Rat_education_Earnest,6.3736,9.5394,0.5889
+Naive,Rat_education_Adrian,11.4858,16.0519,0.8193
+Naive,Rat_education_Liz,19.6341,25.7842,0.7601
+Naive,Rat_education_Tania,51.7502,80.2383,0.8343
+Naive,Rat_office_Annis,2.3786,3.1813,0.4394
+Naive,Rat_office_Ramiro,1.7,2.478,0.5869
+Naive,Rat_office_Kasey,11.0844,15.3308,0.6261
+Naive,Rat_office_Jessica,49.5839,71.8289,0.8185
+Naive,Rat_office_Sammy,13.2687,16.8386,0.7675
+Naive,Rat_public_Kelly,2.5329,3.161,0.7586
+Naive,Rat_public_Kimber,31.7612,45.4692,0.3962
+Naive,Rat_public_Sharron,5.1285,6.3352,0.8831
+Naive,Rat_public_Emilee,11.0682,14.5384,1.2563
+Naive,Rat_public_Neil,3.904,5.4419,0.8011
+Naive,Rat_assembly_Lillie,4.1119,7.6594,1.7479
+Naive,Rat_assembly_Aubrey,1.6353,4.8306,0.2545
+Naive,Rat_assembly_Viola,5.4923,6.9572,0.4702
+Naive,Rat_assembly_Ruth,1.5554,2.6974,0.7527
+SARIMAX,Rat_education_Keith,14.0135,20.1923,0.8078
+SARIMAX,Rat_education_Nellie,108.6608,140.4457,2.1234
+SARIMAX,Rat_education_Earnest,9.215,12.6602,0.8515
+SARIMAX,Rat_education_Adrian,11.5438,15.429,0.8235
+SARIMAX,Rat_education_Liz,21.4354,30.491,0.8299
+SARIMAX,Rat_education_Tania,69.2927,88.1268,1.1172
+SARIMAX,Rat_office_Annis,2.2133,2.7752,0.4089
+SARIMAX,Rat_office_Ramiro,1.2312,1.5766,0.425
+SARIMAX,Rat_office_Kasey,15.0323,19.3736,0.8491
+SARIMAX,Rat_office_Jessica,75.4542,103.9385,1.2455
+SARIMAX,Rat_office_Sammy,6.9548,9.1932,0.4023
+SARIMAX,Rat_public_Kelly,1.739,2.1877,0.5208
+SARIMAX,Rat_public_Kimber,33.083,47.2157,0.4127
+SARIMAX,Rat_public_Sharron,2.9986,4.0476,0.5163
+SARIMAX,Rat_public_Emilee,7.2653,9.765,0.8247
+SARIMAX,Rat_public_Neil,2.95,4.0764,0.6054
+SARIMAX,Rat_assembly_Lillie,6.9976,9.7999,2.9746
+SARIMAX,Rat_assembly_Aubrey,4.913,6.8572,0.7646
+SARIMAX,Rat_assembly_Viola,6.3918,8.701,0.5472
+SARIMAX,Rat_assembly_Ruth,2.3161,2.7753,1.1208
+Local LightGBM,Rat_education_Keith,7.9612,11.5846,0.4589
+Local LightGBM,Rat_education_Nellie,32.7653,51.7171,0.6403
+Local LightGBM,Rat_education_Earnest,3.6943,5.8413,0.3414
+Local LightGBM,Rat_education_Adrian,5.6652,9.9539,0.4041
+Local LightGBM,Rat_education_Liz,14.1459,19.2728,0.5477
+Local LightGBM,Rat_education_Tania,44.2308,66.8667,0.7131
+Local LightGBM,Rat_office_Annis,1.5596,1.9659,0.2881
+Local LightGBM,Rat_office_Ramiro,0.9456,1.3489,0.3265
+Local LightGBM,Rat_office_Kasey,8.6066,11.6405,0.4861
+Local LightGBM,Rat_office_Jessica,47.9852,79.8921,0.7921
+Local LightGBM,Rat_office_Sammy,6.0389,8.1553,0.3493
+Local LightGBM,Rat_public_Kelly,1.3935,1.8105,0.4174
+Local LightGBM,Rat_public_Kimber,29.665,42.907,0.37
+Local LightGBM,Rat_public_Sharron,2.5235,3.4514,0.4345
+Local LightGBM,Rat_public_Emilee,5.7616,7.8762,0.654
+Local LightGBM,Rat_public_Neil,2.1541,3.3496,0.442
+Local LightGBM,Rat_assembly_Lillie,2.2374,4.2434,0.9511
+Local LightGBM,Rat_assembly_Aubrey,1.9027,3.3023,0.2961
+Local LightGBM,Rat_assembly_Viola,4.1582,5.7581,0.356
+Local LightGBM,Rat_assembly_Ruth,1.7669,2.4063,0.855
+Global LightGBM,Rat_education_Keith,8.8652,13.1954,0.511
+Global LightGBM,Rat_education_Nellie,31.8951,52.4363,0.6233
+Global LightGBM,Rat_education_Earnest,3.8921,6.4544,0.3596
+Global LightGBM,Rat_education_Adrian,5.1289,8.5192,0.3659
+Global LightGBM,Rat_education_Liz,12.3637,16.4744,0.4787
+Global LightGBM,Rat_education_Tania,50.8928,76.3036,0.8205
+Global LightGBM,Rat_office_Annis,1.6908,2.1552,0.3124
+Global LightGBM,Rat_office_Ramiro,1.297,1.8329,0.4478
+Global LightGBM,Rat_office_Kasey,7.6892,10.3434,0.4343
+Global LightGBM,Rat_office_Jessica,40.9594,68.3549,0.6761
+Global LightGBM,Rat_office_Sammy,6.1151,8.7635,0.3537
+Global LightGBM,Rat_public_Kelly,1.6266,2.0649,0.4872
+Global LightGBM,Rat_public_Kimber,26.5439,39.9437,0.3311
+Global LightGBM,Rat_public_Sharron,2.5788,3.5157,0.4441
+Global LightGBM,Rat_public_Emilee,5.8935,8.6365,0.669
+Global LightGBM,Rat_public_Neil,2.2053,3.4615,0.4525
+Global LightGBM,Rat_assembly_Lillie,3.0038,5.9894,1.2769
+Global LightGBM,Rat_assembly_Aubrey,1.3977,2.6932,0.2175
+Global LightGBM,Rat_assembly_Viola,3.5435,4.8118,0.3033
+Global LightGBM,Rat_assembly_Ruth,1.2577,1.8798,0.6086
